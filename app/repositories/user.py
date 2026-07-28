@@ -1,6 +1,6 @@
 from database import get_connection
 
-def register_usesr(user_id, user_name, hashed_pwd, email, phone_number,bio):
+def register_user(user_id, user_name, hashed_pwd, email, phone_number,bio):
     with get_connection() as connection:
         connection.execute(
             '''INSERT INTO users(user_id, user_name, hashed_pwd, email, phone_number,bio) VALUES(?, ?, ?, ?, ?, ?)''',
